@@ -47,7 +47,8 @@ _Source code: https://github.com/CaptainFact/captain-fact-frontend_
 
 Injects overlays on HTML5 videos with the community verifications. Used on Thinkerview's website to provide information without the need for a browser extension.
 
-_Source code: https://github.com/CaptainFact/captain-fact-overlay-injector_
+_Source code: https://github.com/CaptainFact/captain-fact-overlay-injector_ <br>
+_Test pages: https://embed.captainfact.io_
 
 ## Web extension
 
