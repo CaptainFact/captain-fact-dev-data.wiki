@@ -6,7 +6,7 @@ Backend is not open-sourced yet, but docker images for the GraphQL API and the A
 
 * Private (team only)
 * Contains all intelligence (vote, comment, create an account...)
-* Only used by the [Frontend](https://github.com/CaptainFact/captain-fact-frontend)
+* Only used by the main website
 * Offers **REST endpoints** for usual stuff and **websockets** for all real-time interactions
 * **Only team** can access the docker image at the moment
 
@@ -19,7 +19,7 @@ _Servers: [Production](https://api.captainfact.io) | [Staging](https://api.stagi
 
 * **Public** API
 * Gives access to most data **except personal information** such as the email addresses
-* It is used by the [javascript injector](https://github.com/CaptainFact/captain-fact-overlay-injector) and thus the [web extension](https://github.com/CaptainFact/captain-fact-extension).
+* It is used by the javascript injector and thus the web extension
 
 _Source code: https://gitlab.com/CaptainFact/captain-fact-api/tree/master/apps/captain_fact_graphql <br>_
 _Docker image: https://hub.docker.com/r/captainfact/graphql-api <br>_
