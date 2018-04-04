@@ -1,6 +1,6 @@
 # Backend
 
-Backend is not open-sourced yet, but docker images for the GraphQL API and the ATOM feed are made available.
+Backend is not open-sourced yet, but docker images for the GraphQL API and the ATOM feed are made available publicly on DockerHub.
 
 ## Main API
 
